@@ -1,0 +1,50 @@
+sample-id	Axis.1	Axis.2	Common name	Diet	Gut morphology	shannon_entropy	Habitat
+ERR3930926	0.007301938	-0.074846351	Pygmy hippopotamus	Herbivore	Foregut fermenting	2.049237719	Forest
+ERR3930927	0.262199412	-0.15395676	Rothschilds giraffe	Herbivore	Foregut fermenting	4.582144035	Grassland
+ERR3930929	0.428575763	-0.003781027	Greater kudu	Herbivore	Foregut fermenting	5.206202296	Forest
+ERR3930930	-0.123734907	-0.012339436	Red panda	Omnivore	Simple	2.719963749	Forest
+ERR3930932	-0.183263582	-0.144101579	Polar bear	Carnivore	Simple	1.873265651	Arctic
+ERR3930934	-0.374421357	-0.161018846	California sea lion	Carnivore	Simple	0.936316888	Coastal
+ERR3930936	-0.394804914	-0.192782901	Meerkat	Omnivore	Simple	1.963290253	Grassland
+ERR3930938	-0.336919214	-0.188970002	African wild dog	Carnivore	Simple	1.979958687	Grassland
+ERR3930943	0.397950904	-0.096343387	Reindeer	Herbivore	Foregut fermenting	5.216894297	Arctic
+ERR3930945	-0.170570764	-0.104407614	Miniature pig	Omnivore	Simple	1.578399994	Domestic
+ERR3930948	-0.071235447	0.548737407	Horse	Herbivore	Hindgut fermenting	3.333800966	Grassland
+ERR3930949	0.335116637	-0.138318668	Bactrian camel	Herbivore	Foregut fermenting	5.218708703	Desert
+ERR3930951	0.047229163	-0.150906957	Giant anteater	Omnivore	Simple	4.173028614	Forest
+ERR3930952	0.421996226	-0.085668551	Reindeer	Herbivore	Foregut fermenting	5.771604847	Arctic
+ERR3930954	-0.230210551	-0.002963631	South american coati	Omnivore	Simple	2.067921833	Forest
+ERR3930955	-0.070057613	0.317508234	Lowland tapir	Herbivore	Hindgut fermenting	3.295431279	Forest
+ERR3930957	0.394496638	-0.040661589	Reindeer	Herbivore	Foregut fermenting	5.194450139	Arctic
+ERR3930958	0.449580815	-0.079964889	Boer goat	Herbivore	Foregut fermenting	5.79888689	Domestic
+ERR3930961	-0.153641555	-0.121635661	Brown bear	Omnivore	Simple	2.394525032	Forest
+ERR3930963	-0.082562195	0.097655907	Hamadryas baboon	Omnivore	Simple	0.963033019	Grassland
+ERR3930964	-0.088576026	0.137039323	Chimpanzee	Omnivore	Simple	2.179127513	Forest
+ERR3930966	0.400045292	-0.164741959	Scimitar oryx	Herbivore	Foregut fermenting	5.60487059	Desert
+ERR3930967	-0.329862204	-0.124270756	Dwarf mongoose	Omnivore	Simple	1.422237466	Grassland
+ERR3930969	0.459729965	-0.069684239	Boer goat	Herbivore	Foregut fermenting	5.646669411	Domestic
+ERR3930970	0.315138023	0.016540582	Thomsons gazelle	Herbivore	Foregut fermenting	3.28709351	Grassland
+ERR3930971	-0.052096905	0.459841102	Chapmans zebra	Herbivore	Hindgut fermenting	3.200653721	Grassland
+ERR3930973	0.112046107	-0.034118809	Cape giraffe	Herbivore	Foregut fermenting	2.419610884	Grassland
+ERR3930974	0.37609587	-0.026636062	Masai giraffe	Herbivore	Foregut fermenting	4.731520166	Grassland
+ERR3930975	0.31991779	-0.034949111	Impala	Herbivore	Foregut fermenting	3.70720493	Grassland
+ERR3930978	0.048105476	-0.111522453	Cape giraffe	Herbivore	Foregut fermenting	3.227356372	Grassland
+ERR3930980	-0.20602109	0.329439997	Chapmans zebra	Herbivore	Hindgut fermenting	2.706659727	Grassland
+ERR3930981	-0.187540824	-0.085777812	Impala	Herbivore	Foregut fermenting	1.27251489	Grassland
+ERR3930983	-0.211456456	-0.024040153	African elephant	Herbivore	Hindgut fermenting	1.595811563	Forest
+ERR3930985	-0.094840391	0.624029488	Grevys zebra	Herbivore	Hindgut fermenting	2.94089722	Grassland
+ERR3930989	0.412505199	-0.029008491	Sika deer	Herbivore	Foregut fermenting	5.382785892	Forest
+ERR3930990	-0.388636991	-0.19169105	European badger	Omnivore	Simple	1.453995874	Forest
+ERR3930994	-0.358200777	-0.202612552	Lion	Carnivore	Simple	2.347023121	Grassland
+ERR3930995	-0.379864961	-0.213344568	Cheetah	Carnivore	Simple	2.014371911	Grassland
+ERR3930998	-0.105196518	-0.129077683	African buffalo	Herbivore	Foregut fermenting	2.753342817	Grassland
+ERR3930999	-0.181209311	-0.102725062	Impala	Herbivore	Foregut fermenting	1.813719742	Grassland
+ERR3931006	-0.065236943	0.6147293	Maneless zebra	Herbivore	Hindgut fermenting	3.376998041	Grassland
+ERR3931008	-0.385499808	-0.193727543	Lion	Carnivore	Simple	1.943828577	Grassland
+ERR3931009	0.381674494	-0.084528918	Rothschilds giraffe	Herbivore	Foregut fermenting	4.991844308	Grassland
+ERR3931010	-0.411834017	-0.235829176	Lion	Carnivore	Simple	2.064127058	Grassland
+ERR3931011	0.401205727	-0.024097	Reticulated giraffe	Herbivore	Foregut fermenting	4.920902228	Grassland
+ERR3931012	-0.088801072	0.635223881	Grants zebra	Herbivore	Hindgut fermenting	3.350603268	Grassland
+ERR3931013	-0.143734784	0.457165246	Chapmans zebra	Herbivore	Hindgut fermenting	2.070746195	Grassland
+ERR3931014	-0.360104265	-0.224835862	Siberian tiger	Carnivore	Simple	2.24985909	Forest
+ERR3931015	0.259224001	-0.178023361	Reticulated giraffe	Herbivore	Foregut fermenting	4.942230672	Grassland
